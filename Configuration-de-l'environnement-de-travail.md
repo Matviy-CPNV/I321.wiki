@@ -11,6 +11,7 @@ Après avoir installé Node.js, ouvrez CMD en mode administrateur et mettez npm 
 **npm install -g npm**
 
 ## [Lien pour Webstorm v2025.2](https://www.jetbrains.com/webstorm/download/?section=windows)
+Téléchargez puis exécutez WebStorm.exe. Si nécessaire, créez un compte JetBrains pour activer votre licence ou profiter de l’édition non commercial.
 
 ### Vérification de la bonne installation: 
 <img width="313" height="178" alt="image" src="https://github.com/user-attachments/assets/f30e0d07-ba8f-4ad4-827b-4a2a488c86cc" />
