@@ -1,8 +1,14 @@
 ## [Lien pour git for windows v2.50.1](https://git-scm.com/downloads/win)
+Téléchargez l’installateur depuis le lien, lancez-le et suivez les options par défaut. Git s’intégrera à votre terminal Windows et à l’explorateur de fichiers.
 
 ## [Lien pour Node v22.18.0](https://nodejs.org/fr/download)
+Allez sur le site officiel et choisissez l’installateur Windows. L'installation configurera Node.js et npm en une seule étape.
+<img width="762" height="92" alt="image" src="https://github.com/user-attachments/assets/21378ed1-ddbf-47ef-ba7c-d9956855a9ed" />
 
-## NPM v11.5.2: npm install -g npm
+
+## NPM v11.5.2:
+Après avoir installé Node.js, ouvrez CMD en mode administrateur et mettez npm à jour vers la version 11.5.2 avec la commande:
+**npm install -g npm**
 
 ## [Lien pour Webstorm v2025.2](https://www.jetbrains.com/webstorm/download/?section=windows)
 
