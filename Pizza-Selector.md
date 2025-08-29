@@ -13,8 +13,10 @@ Mettre en place un serveur Express.js capable de :
 ---
 
 ## 3. Définition des données
+
 Préparer une liste d’objets représentant chaque pizza.  
 Chaque objet contient un identifiant numérique, un nom et le chemin vers son image.
+
 ---
 
 ## 4. Configuration du serveur
