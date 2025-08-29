@@ -19,23 +19,14 @@ Chaque objet contient un identifiant numérique, un nom et le chemin vers son im
 
 ---
 
-## 4. Routes
-
- - Get//pizzas list all pizzas
- - Get/pizzas/:id chose one pizza
- - Post /pizzas add a new
- - Delete /pizzas/:id delete pizza
-
----
-
-## 5. Configuration du serveur
+## 4. Configuration du serveur
 Dans le fichier principal de l’application :
 - Charger et configurer Express.
 - Configurer la session pour conserver le panier utilisateur entre les requêtes.
 - Monter les routes principales et API.
 ---
 
-## 6. Création des routes API
+## 5. Création des routes API
 Prévoir deux endpoints :
  - Post /pizzas/cart add new pizza in order
  - Get//pizzas list all pizzas
