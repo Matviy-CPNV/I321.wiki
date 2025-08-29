@@ -37,7 +37,7 @@ Dans le fichier principal de l’application :
 
 ## 6. Création des routes API
 Prévoir deux endpoints :
- - Post /api/cart add new pizza in order
+ - Post /pizzas/cart add new pizza in order
  - Get//pizzas list all pizzas
  - Get/pizzas/:id chose one pizza
  - Post /pizzas add a new
