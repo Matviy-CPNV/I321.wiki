@@ -37,6 +37,9 @@ Dans le fichier principal de l’application :
 
 ## 6. Création des routes API
 Prévoir deux endpoints :
-- **GET /api/pizzas** pour renvoyer la liste complète des pizzas au format JSON.
-- **POST /api/cart** pour ajouter une pizza au panier en fonction de l’ID reçu dans la requête, puis renvoyer le contenu actualisé du panier.
+ - POST /api/cart add new pizza in order
+ - Get//pizzas list all pizzas
+ - Get/pizzas/:id chose one pizza
+ - Post /pizzas add a new
+ - Delete /pizzas/:id delete pizza
 ---
